@@ -28,7 +28,7 @@ Here's how we configure webpack to use Angular as a plugin.
 ```javascript
 var path = require('path');
 module.exports = {
-  entry: path.resolve(__dirname, '../app/main.js')
+  entry: path.resolve(__dirname, '../app/main.js'),
   output: {
     path: path.resolve(__dirname, '../build'),
     filename: 'bundle.js'
