@@ -18,7 +18,7 @@ angular
 ```
 
 ## Including Angular JS as a plugin
-To use use Angular JS in your JavaScript modules, you can use webpack to make Angular available as a global to all modules. Otherwise, you can require Angular in any module file where you need it.
+To use Angular JS in your JavaScript modules, you can use webpack to make Angular available as a global to all modules. Otherwise, you can require Angular in any module file where you need it.
 
 `var angular = require('angular');`
 
