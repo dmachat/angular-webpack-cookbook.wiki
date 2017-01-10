@@ -6,7 +6,7 @@ Webpack config can be broken up to accomplish different things per npm task. For
 ```json
 "scripts": {
   "run": "webpack --watch --hot",
-  "build": "webpack config=webpack.min.config.js"
+  "build": "webpack --config=webpack.min.config.js"
 }
 ```
 
