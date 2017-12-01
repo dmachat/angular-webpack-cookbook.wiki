@@ -37,3 +37,5 @@ config.plugins.push(new webpack.optimize.UglifyJsPlugin({minimize: true}));
 
 module.exports = config;
 ```
+
+See also [webpack-merge](https://github.com/survivejs/webpack-merge).
